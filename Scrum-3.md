@@ -1,0 +1,3 @@
+Accomplishments: 
+
+Responsibilities: 

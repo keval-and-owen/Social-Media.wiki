@@ -24,4 +24,4 @@ While integrating the loading aspect for the various pages, after I implemented 
 
 ## Photo and Daily Burndown Chart: 
 
-![IMG_0107](https://user-images.githubusercontent.com/43856399/56704545-86fb5500-66db-11e9-9adc-7e43c4a9f43d.jpg)
+![Screen Shot 2019-04-24 at 10 02 00 PM](https://user-images.githubusercontent.com/43856399/56704829-a5ae1b80-66dc-11e9-9ff5-b8c75217a791.png)

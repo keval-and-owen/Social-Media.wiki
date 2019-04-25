@@ -1,4 +1,4 @@
-# Goals:
+## Goals:
 
 - Work on completing a user story. Each scrum we want to check off another user story, or at least come close to completing one.
 
@@ -17,3 +17,9 @@
 - Styled Buttons and other CSS touches
 
 - All goals were completed
+
+## Photo and Burndown Chart:
+
+![IMG_0080](https://user-images.githubusercontent.com/43856399/56704405-f45ab600-66da-11e9-85ee-419d54487f38.jpg)
+
+

@@ -1,4 +1,4 @@
-# Sprint Planning
+![](file:///Users/keval.ghai/Desktop/Screen%20Shot%202019-04-24%20at%209.12.01%20PM.png)# Sprint Planning
 
 Goals:
 

@@ -21,3 +21,7 @@ While integrating the loading aspect for the various pages, after I implemented 
 - Continued to fix bugs and made adjustments 
 
 - Completed goals
+
+## Photo and Daily Burndown Chart: 
+
+![IMG_0107](https://user-images.githubusercontent.com/43856399/56704545-86fb5500-66db-11e9-9adc-7e43c4a9f43d.jpg)

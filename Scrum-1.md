@@ -1,4 +1,3 @@
-# Scrum 1
 
 ## Goals
 

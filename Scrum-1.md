@@ -24,3 +24,7 @@
 - We took pictures of us working together 
 
 - Continued to polish and fix minor bugs throughout the scrum
+
+## Photos and Charts: 
+
+![IMG_0092](https://user-images.githubusercontent.com/43856399/56703567-7fd24800-66d7-11e9-81db-a1c5de8d8df7.jpg)

@@ -1,6 +1,6 @@
 # Scrum 1
 
-Goals
+## Goals
 
 - Complete one user story. We should find the one user story that is easiest, so we can quickly knock it off. This will then allow us to know how much time we have for the harder user stories.
 
@@ -14,7 +14,7 @@ Goals
 
 
 
-Accomplishments: 
+## Accomplishments: 
 
 - We updated our wiki 
 

@@ -1,3 +1,27 @@
+# Scrum 1
+
+Goals
+
+- Complete one user story. We should find the one user story that is easiest, so we can quickly knock it off. This will then allow us to know how much time we have for the harder user stories.
+
+- Upload to the repository. We have to update and upload our progress to our repo.
+
+- Take photos. This will allow us to obtain proof that we were on task and working efficiently.
+
+- Find possible problems, and fix them. We need to realize our mistakes and fix them quickly. This will allow us to work worry free for the upcoming classes.
+
+
+
+
+
 Accomplishments: 
 
-Responsibilities: 
+- We updated our wiki 
+
+- We completed the 4th user story, which was to have a place where jobs can be posted 
+
+- We began the fundamentals of our code and website, worrying about that compared to aesthetics
+ 
+- We took pictures of us working together 
+
+- Continued to polish and fix minor bugs throughout the scrum

@@ -28,3 +28,5 @@
 ## Photos and Charts: 
 
 ![IMG_0092](https://user-images.githubusercontent.com/43856399/56703567-7fd24800-66d7-11e9-81db-a1c5de8d8df7.jpg)
+
+![Screen Shot 2019-04-24 at 9 28 05 PM](https://user-images.githubusercontent.com/43856399/56703657-e8b9c000-66d7-11e9-857b-0255e03187f9.png)

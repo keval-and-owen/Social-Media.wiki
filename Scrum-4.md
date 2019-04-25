@@ -1,3 +1,19 @@
-Accomplishments: 
+## Goals:
 
-Responsibilities:  
+- Upload to the wiki. Since we are nearing the last few scrums, we need to be organized, in what we have completed, and what still needs to be done. 
+
+- Add detail to the wiki. To get the most honest results, we need our wiki to be as detailed as possible. This will allow for the best reflections.
+
+- Complete one user story
+
+## Accomplishments: 
+
+- Plan for the last scrum. We have made a plan, therefore we feel confident in our ability to finish on time.
+
+- Established timeline and prepared for next scrum
+
+- Photos. Take photos of our working progress
+
+- Wiki. We completed our wiki uploads
+
+- Added the ability to change the font style

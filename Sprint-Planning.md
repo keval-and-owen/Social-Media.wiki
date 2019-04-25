@@ -33,3 +33,7 @@ All goals were completed.
 
 Burndown Chart:
 ![Screen Shot 2019-04-24 at 9 12 01 PM](https://user-images.githubusercontent.com/43856399/56703264-09811600-66d6-11e9-8493-6f5ad323795f.png)
+
+Daily Burndown: 
+
+![Screen Shot 2019-04-24 at 9 20 24 PM](https://user-images.githubusercontent.com/43856399/56703447-dc813300-66d6-11e9-9d9d-06178e2e095c.png)

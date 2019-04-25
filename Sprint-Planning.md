@@ -32,4 +32,4 @@ All goals were completed.
 - Assign roles including Keval being the primary coder and Owen recording progress. 
 
 Burndown Chart:
-
+![Screen Shot 2019-04-24 at 9 12 01 PM](https://user-images.githubusercontent.com/43856399/56703264-09811600-66d6-11e9-8493-6f5ad323795f.png)

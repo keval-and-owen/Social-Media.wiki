@@ -1,3 +1,19 @@
-Accomplishments: 
+# Goals:
 
-Responsibilities:  
+- Work on completing a user story. Each scrum we want to check off another user story, or at least come close to completing one.
+
+- Take photos of our work and progress. This will also allow us to interact with the surrounding environment.
+ 
+- Update google doc and repo to track our progress.
+
+- Begin the aesthetic aspect of the code. This is very important as a user may see an ugly layout and leave our site.
+
+## Accomplishments: 
+
+- Created various pages such as the homepage, and the post a job page.
+
+- Added a slideshow to the homepage to display various jobs.
+
+- Styled Buttons and other CSS touches
+
+- All goals were completed

@@ -14,6 +14,8 @@ Keval- Was very focused, and was a key attribute to the additions in our code. H
 - We organized our code, so it was neat and tidy. This allowed us to find things and clarify stuff in our code easily.
 - We got some crucial help from Mr. Hoel, which allowed us to progress forward.
 
-### Photo: ![IMG_0625](https://user-images.githubusercontent.com/43856399/58393883-ab19c100-800e-11e9-800e-85e1ff32ab0c.jpg)
+### Photo: 
+
+![IMG_0625](https://user-images.githubusercontent.com/43856399/58393883-ab19c100-800e-11e9-800e-85e1ff32ab0c.jpg)
 
 
